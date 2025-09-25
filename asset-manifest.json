@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-basics-Exercise-4/static/css/main.916b6e8c.css",
+    "main.js": "/React-basics-Exercise-4/static/js/main.86b81edf.js",
+    "index.html": "/React-basics-Exercise-4/index.html",
+    "main.916b6e8c.css.map": "/React-basics-Exercise-4/static/css/main.916b6e8c.css.map",
+    "main.86b81edf.js.map": "/React-basics-Exercise-4/static/js/main.86b81edf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.916b6e8c.css",
+    "static/js/main.86b81edf.js"
+  ]
+}
